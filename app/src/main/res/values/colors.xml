@@ -1,0 +1,14 @@
+<resources>
+    <color name="factory_bg">#1A1A1B</color>
+    <color name="factory_card">#2D2D30</color>
+    <color name="factory_yellow">#FFD700</color>
+    <color name="factory_text">#FFFFFF</color>
+    <color name="factory_accent">#4FC3F7</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color></resources>
